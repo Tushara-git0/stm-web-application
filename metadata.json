@@ -1,0 +1,6 @@
+{
+  "name": "Innovexa Catalyst",
+  "description": "A feature-rich, scalable, and secure Smart Task Manager Web Application with role-based access, analytics, and collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
